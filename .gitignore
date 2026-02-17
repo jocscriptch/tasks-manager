@@ -1,41 +1,55 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
+# Dependencies
 /node_modules
 /.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+.pnp.js
+.yarn/install-state.gz
 
-# testing
+# Testing
 /coverage
 
-# next.js
+# Next.js
 /.next/
 /out/
-
-# production
 /build
 
-# misc
+# Production
+/dist
+
+# Misc
 .DS_Store
 *.pem
+Thumbs.db
 
-# debug
+# Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# Local Env Files
+# Strictly ignore ALL .env files to ensure no secrets are leaked
+# If you need to share environment variables, create a .env.example
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
 
-# vercel
+# Vercel
 .vercel
 
-# typescript
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Editor directories and files
+.idea/
+.vscode/
+# Keep essential VS Code extensions recommended if present, but ignore settings potentially
+!.vscode/extensions.json
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
